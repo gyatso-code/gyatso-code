@@ -10,16 +10,6 @@
   <img src="https://img.shields.io/badge/Telegram-18181B?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
 </a>
 
-<br/>
-
-### About Me
-
-I'm a **QA Engineer** based in Minsk, Belarus, with 1.5 years of commercial experience in web and mobile application testing.
-
-I focus on software quality, user experience and building reliable products. Beyond testing, I enjoy exploring development and creating my own projects.
-
-<br/>
-
 ### 💜 Featured Project
 
 **SubWatch — Subscription Tracker**
